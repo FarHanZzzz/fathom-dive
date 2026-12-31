@@ -1,0 +1,108 @@
+Fathom · Sources and credits
+
+The game code is MIT licensed. See LICENSE.
+Nunito is distributed under the SIL Open Font License. See NUNITO-LICENSE.txt.
+The original reef and abyss artwork was generated with OpenAI's built-in image tool for this game. The submarine was drawn as an original SVG.
+
+Princeton WordNet 3.0. Copyright 2006 by Princeton University. See WORDNET-LICENSE.txt.
+https://wordnet.princeton.edu/
+English topics follow WordNet noun relationships with locally supplied additions.
+DWYL English words, public domain. See DWYL-LICENSE.txt.
+https://github.com/dwyl/english-words
+
+The files in lexicons/ are adapted from FrequencyWords by Hermit Dave, 2018 OpenSubtitles data. They retain the Creative Commons Attribution-ShareAlike 4.0 license.
+https://github.com/hermitdave/FrequencyWords/tree/master/content/2018
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes include removing counts, normalizing case and Unicode, filtering punctuation, deduplicating words and retaining up to 50,000 entries per edition. Each word list remains separately available under the same license. These are observed word forms. Names, informal expressions, transcription errors and inflected words may occur. Word challenges follow this local collection. Topic rounds use English answer sets.
+
+Optional online entry lookups use the Free Dictionary API and Wiktionary.
+https://dictionaryapi.dev/
+https://en.wiktionary.org/
+Selecting an online lookup sends the chosen answer to the relevant service. Lookups are separate from scoring.
+The optional editor tool fetches Wikidata structured facts under CC0.
+https://www.wikidata.org/wiki/Wikidata:Licensing
+
+Portrait collections
+The following Wikimedia Commons thumbnails are included unchanged under their individual licenses. Each link identifies the source work. No affiliation or endorsement is implied. The game code license does not cover the photographs.
+
+media/tyra.png · Tyra Banks · Juice Group
+https://commons.wikimedia.org/wiki/File:Tyra_Banks_2018_4.png
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+Biographical reference · https://en.wikipedia.org/wiki/Tyra_Banks
+
+media/cindy.jpg · Cindy Crawford · Kevin Paul
+https://commons.wikimedia.org/wiki/File:Cindy_Crawford_at_WWD_Style_Awards_2026_(cropped).jpg
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Cindy_Crawford
+
+media/heidi.jpg · Heidi Klum · Colleen Sturtevant
+https://commons.wikimedia.org/wiki/File:Heidi_Klum_Colleen_Sturtevant_Photography-3.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Heidi_Klum
+
+media/sunny.jpg · Sunny Leone · Verghese TK
+https://commons.wikimedia.org/wiki/File:Sunny_Leone_at_Ginna_press_meet_(1)_(cropped).jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Sunny_Leone
+
+media/gisele.jpg · Gisele Bündchen · Tiago Chediak
+https://commons.wikimedia.org/wiki/File:Gisele_Bundchen2.jpg
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+Biographical reference · https://en.wikipedia.org/wiki/Gisele_B%C3%BCndchen
+
+media/adriana.jpg · Adriana Lima · LucaFazPhoto
+https://commons.wikimedia.org/wiki/File:Adriana_Lima_at_80th_Venice_International_Film_Festival.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Adriana_Lima
+
+media/stormy.jpg · Stormy Daniels · Glenn Francis (Toglenn)
+https://commons.wikimedia.org/wiki/File:Stormy_Daniels_2015.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Stormy_Daniels
+
+media/lisa.jpg · Lisa Ann · Glenn Francis (Toglenn)
+https://commons.wikimedia.org/wiki/File:Lisa_Ann_2014_by_Glenn_Francis.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Lisa_Ann
+
+media/naomi.jpg · Naomi Campbell · Georges Biard
+https://commons.wikimedia.org/wiki/File:Naomi_Campbell_Cannes_2018.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Naomi_Campbell
+
+media/tori.jpg · Tori Black · Glenn Francis (Toglenn)
+https://commons.wikimedia.org/wiki/File:Tori_Black_2014_(cropped).jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0
+Biographical reference · https://en.wikipedia.org/wiki/Tori_Black
+
+media/sasha.jpg · Sasha Grey · Gabriel Saldana from Monterrey, Mexico
+https://commons.wikimedia.org/wiki/File:Sasha_Grey-December_2013.jpg
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0
+Biographical reference · https://en.wikipedia.org/wiki/Sasha_Grey
+
+media/kendall.jpg · Kendall Jenner · Colleen Sturtevant
+https://commons.wikimedia.org/wiki/File:Kendall_Jenner_Venice_Film_Festival_2_(cropped).jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Kendall_Jenner
+
+media/asa.jpg · Asa Akira · Baldwin Saintilus from USA
+https://commons.wikimedia.org/wiki/File:Asa_Akira_2016_(cropped).jpg
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0
+Biographical reference · https://en.wikipedia.org/wiki/Asa_Akira
+
+media/angela.jpg · Angela White · Glenn Francis (Toglenn)
+https://commons.wikimedia.org/wiki/File:Angela_White_2019_by_Glenn_Francis.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Angela_White
+
+media/mia.png · Mia Khalifa · Hey B*tch! Highlights
+https://commons.wikimedia.org/wiki/File:Mia_Khalifa_in_2019.png
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0
+Biographical reference · https://en.wikipedia.org/wiki/Mia_Khalifa
+
+media/bella.jpg · Bella Hadid · Gabriel Hutchinson
+https://commons.wikimedia.org/wiki/File:Bella_Hadid_at_the_2026_Cannes_Film_Festival_01_(cropped).jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0
+Biographical reference · https://en.wikipedia.org/wiki/Bella_Hadid
+
+The two silent video rewards are original motion graphics generated by tools/reel.py for Fathom and distributed under the project license.

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="200" viewBox="0 0 330 200">
+<defs>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#fff6a2"/><stop offset=".2" stop-color="#ffdc43"/><stop offset=".62" stop-color="#ffbc1c"/><stop offset="1" stop-color="#ef6d10"/></linearGradient>
+ <linearGradient id="glass" x2=".5" y2="1"><stop stop-color="#1399bc"/><stop offset=".6" stop-color="#055680"/><stop offset="1" stop-color="#052e50"/></linearGradient>
+ <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#a8eef4"/><stop offset=".5" stop-color="#6498aa"/><stop offset="1" stop-color="#41667d"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#fffad8"/><stop offset="1" stop-color="#ffed9a" stop-opacity="0"/></radialGradient>
+</defs>
+<g stroke="#062f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M120 152v27m99-27v27" stroke-width="12"/>
+<path d="M98 180h136l12-5" stroke-width="10"/>
+<path d="M151 63V30q0-12 12-12h16v13h-12v32" fill="url(#steel)"/>
+<rect x="173" y="12" width="16" height="25" rx="5" fill="#ff7450"/>
+<path d="M117 75V55q0-12 14-12h51q16 0 16 13v17" fill="url(#body)"/>
+<path d="M54 93 35 61q-4-9 8-9h11q19 0 45 34M54 125l-17 29q-5 9 7 9h11q19 0 44-28" fill="#fda72a"/>
+<rect x="24" y="101" width="50" height="16" rx="6" fill="url(#steel)"/>
+<path d="M23 109Q1 72 21 73q14 1 2 36Q44 146 23 145q-15-1 0-36" fill="#ff8741"/>
+<circle cx="23" cy="109" r="9" fill="url(#steel)"/>
+<path d="M57 89Q91 58 169 58h45c90 0 90 106 0 106h-45q-78 0-112-33Z" fill="url(#body)"/>
+<path d="M60 126Q140 154 222 147q41-3 56-31-3 45-66 45h-49q-68 0-103-32" stroke="none" fill="#e16a13" opacity=".62"/>
+<path d="M104 77Q140 64 210 68" stroke="#fffbc7" stroke-width="6" fill="none"/>
+<path d="M47 91h16v37H47q-9-18 0-37" fill="url(#steel)"/>
+<path d="M82 101h19m-19 9h19m-19 9h19" stroke-width="5"/>
+<circle cx="145" cy="111" r="21" fill="url(#steel)"/><circle cx="145" cy="111" r="14" fill="url(#glass)" stroke-width="3"/>
+<path d="M138 108q2-5 7-5" fill="none" stroke="#baf9fb" stroke-width="3"/>
+<circle cx="219" cy="110" r="36" fill="url(#steel)"/>
+<circle cx="219" cy="110" r="27" fill="url(#glass)" stroke-width="4"/>
+<path d="M199 112q1-19 21-21" stroke="#b2f9ff" fill="none" stroke-width="5"/>
+<path d="M228 129q7-3 10-10" stroke="#2485a3" fill="none" stroke-width="3"/>
+<rect x="275" y="99" width="18" height="26" rx="5" fill="#305469"/>
+<path d="M290 95q16 17 0 34Z" fill="#fffac4" stroke-width="3"/>
+</g>
+<circle cx="296" cy="112" r="32" fill="url(#light)" opacity=".9"/>
+</svg>

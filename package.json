@@ -1,0 +1,16 @@
+{
+  "name": "fathom-trivia",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "dictionary": "node tools/dictionary.mjs",
+    "facts": "node tools/facts.mjs",
+    "pack": "node tools/pack.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/nunito": "6.0.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "Q89",
+  "label": "apple",
+  "aliases": [
+    "apple fruit"
+  ],
+  "source": "https://www.wikidata.org/wiki/Special:EntityData/Q89.json",
+  "license": "CC0",
+  "revision": 2588528656,
+  "retrieved": "2026-12-31T18:36:09.442Z",
+  "instanceOf": [
+    "Q140646522"
+  ],
+  "subclassOf": [
+    "Q41274",
+    "Q145150",
+    "Q3314483"
+  ],
+  "parentTaxon": []
+}

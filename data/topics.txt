@@ -1,0 +1,60 @@
+# WordNet noun sense | genre | prompt object | narrower topics
+02062017|Ocean|an aquatic mammal|02062430 02075927
+02062430|Ocean|a whale, dolphin or porpoise|02062744
+02075927|Ocean|a seal, sea lion or walrus
+02062744|Ocean|a kind of whale
+02512053|Ocean|a fish|01482330
+01482330|Ocean|a type of shark
+01974773|Ocean|a crustacean
+02021795|Ocean|a seabird
+04530566|Ocean|a watercraft|02858304
+02858304|Ocean|a kind of boat
+09426788|Ocean|a sea
+01861778|Nature|a mammal|02084071 02121620 02329401 02062017
+02084071|Nature|a dog breed|02087551
+02087551|Nature|a kind of hound
+02121620|Nature|a type of cat
+02329401|Nature|a rodent
+01661091|Nature|a reptile|01726692 01674464 01662784
+01726692|Nature|a type of snake
+01674464|Nature|a type of lizard
+01662784|Nature|a type of turtle
+01503061|Nature|a bird|02021795 01613294
+01613294|Nature|a kind of eagle
+02159955|Nature|an insect|02164464 02274259
+02164464|Nature|a type of beetle
+02274259|Nature|a type of butterfly
+13104059|Nature|a type of tree
+01699831|Nature|a dinosaur
+07705931|Food|a fruit|07739125 07742704 07747055
+07739125|Food|an apple variety
+07742704|Food|a berry
+07747055|Food|a citrus fruit
+07707451|Food|a vegetable
+07609840|Food|a dessert|07625493 07628870 07611358 07635155
+07625493|Food|a kind of pie
+07628870|Food|a type of cake
+07611358|Food|a frozen dessert
+07635155|Food|a kind of cookie
+07881800|Food|a beverage
+07679356|Food|a type of bread
+07850329|Food|a type of cheese
+07698915|Food|a pasta shape
+07812184|Food|a spice
+03800933|Everyday|a musical instrument|03915437 04338517 04586932
+03915437|Everyday|a percussion instrument
+04338517|Everyday|a string instrument
+04586932|Everyday|a wind instrument|04598582
+04598582|Everyday|a woodwind instrument
+03051540|Everyday|an item of clothing|04199027 03497657
+04199027|Everyday|a type of shoe
+03497657|Everyday|a type of hat
+04524313|Everyday|a vehicle|03791235 02686568
+03791235|Everyday|a motor vehicle|02958343
+02958343|Everyday|a type of car
+02686568|Everyday|an aircraft
+04451818|Everyday|a tool|03489162
+03489162|Everyday|a hand tool
+03405725|Everyday|a piece of furniture|04161981
+04161981|Everyday|a type of seat
+04956594|Everyday|a color
